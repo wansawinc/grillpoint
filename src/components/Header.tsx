@@ -53,7 +53,7 @@ export default function Header() {
 
       {/* Mobile Nav */}
       {isOpen && (
-        <div className="md:hidden glass border-t border-white/5 absolute top-20 left-0 w-full py-4">
+        <div className="md:hidden bg-neutral-900 border-t border-white/10 absolute top-20 left-0 w-full py-4 shadow-2xl">
           <nav className="flex flex-col container mx-auto px-6 gap-4">
             {navLinks.map((link) => (
               <Link

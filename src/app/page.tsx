@@ -80,9 +80,25 @@ export default function Home() {
             <div className="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-red-500/10 rounded-[3rem] -z-10 -rotate-3 blur-sm" />
             
             <div className="relative w-full h-full glass rounded-[2rem] flex items-center justify-center overflow-hidden border border-white/20 shadow-2xl">
-              <div className="animate-pulse flex flex-col items-center">
-                <Image src="/logo.png" alt="Grill Point Logo" width={200} height={200} className="drop-shadow-[0_0_40px_rgba(234,88,12,0.4)]" />
-              </div>
+              <svg viewBox="0 0 100 100" className="w-64 h-64 md:w-80 md:h-80 drop-shadow-[0_0_40px_rgba(234,88,12,0.4)] animate-[spin_20s_linear_infinite]" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="45" fill="#eab308" stroke="#ca8a04" strokeWidth="4" />
+                <circle cx="50" cy="50" r="40" fill="#facc15" />
+                <circle cx="35" cy="35" r="5" fill="#ef4444" className="animate-pulse" style={{ animationDuration: '3s' }} />
+                <circle cx="65" cy="45" r="5" fill="#ef4444" className="animate-pulse" style={{ animationDelay: '0.5s', animationDuration: '3s' }} />
+                <circle cx="45" cy="70" r="6" fill="#ef4444" className="animate-pulse" style={{ animationDelay: '1s', animationDuration: '3s' }} />
+                <circle cx="20" cy="55" r="4" fill="#ef4444" className="animate-pulse" style={{ animationDelay: '1.5s', animationDuration: '3s' }} />
+                
+                <g stroke="#ca8a04" strokeWidth="1.5" opacity="0.6">
+                  <line x1="50" y1="50" x2="50" y2="5" />
+                  <line x1="50" y1="50" x2="93" y2="65" />
+                  <line x1="50" y1="50" x2="7" y2="65" />
+                </g>
+                
+                <g className="animate-[ping_3s_infinite_ease-in-out_alternate]" style={{ transformOrigin: '50px 50px' }}>
+                  <path d="M50 50 L50 3 A47 47 0 0 1 94 33 Z" fill="#fde047" stroke="#ca8a04" strokeWidth="1" />
+                  <circle cx="70" cy="25" r="4" fill="#ef4444" />
+                </g>
+              </svg>
             </div>
           </motion.div>
         </div>
